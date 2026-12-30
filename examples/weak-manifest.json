@@ -1,0 +1,67 @@
+{
+  "collection": {
+    "ended_at": "2025-01-01",
+    "started_at": "2025-06-01"
+  },
+  "consent": {
+    "documented": false
+  },
+  "description": "FICTIONAL EXAMPLE ONLY. Deliberately weak manifest showing the problems Isnad is designed to catch. No real dataset is described.",
+  "fictional_example": true,
+  "integrity": {
+    "checksum": "not-a-real-checksum",
+    "checksum_algorithm": "sha256"
+  },
+  "labels": {
+    "classes": [
+      {
+        "count": 5000,
+        "name": "normal"
+      },
+      {
+        "count": 300,
+        "name": "dry"
+      },
+      {
+        "count": 120,
+        "name": "oily"
+      }
+    ],
+    "field": "skin_type"
+  },
+  "licence": {
+    "commercial_use": false,
+    "exact_text_available": false,
+    "name": "free"
+  },
+  "name": "Scraped Faces (weak fictional example)",
+  "privacy": {
+    "anonymised": false,
+    "contains_direct_identifiers": true
+  },
+  "source": {
+    "official_url": "http://random-mirror.example.net/faces.zip",
+    "organization": "",
+    "retrieved_at": "sometime last year"
+  },
+  "splits": {
+    "test_subject_ids": [
+      "S004",
+      "S201"
+    ],
+    "train_subject_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004"
+    ],
+    "validation_subject_ids": [
+      "S003",
+      "S101"
+    ]
+  },
+  "subjects": {
+    "count": 900,
+    "records": 5420
+  }
+}

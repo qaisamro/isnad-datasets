@@ -1,0 +1,90 @@
+{
+  "collection": {
+    "ended_at": "2024-06-30",
+    "method": "Standardised clinic photography under controlled lighting (fictional).",
+    "started_at": "2024-01-01"
+  },
+  "consent": {
+    "basis": "Written informed consent from every participant before imaging.",
+    "documented": true,
+    "ethics_approval": "Example Ethics Board approval EX-2024-001 (fictional).",
+    "withdrawal_process": "Participants may withdraw by contacting the lab; their records are removed from the next release."
+  },
+  "description": "FICTIONAL EXAMPLE ONLY. Invented manifest showing what a well-documented skin-imaging dataset record looks like. No real people, images, or organisation are described.",
+  "fictional_example": true,
+  "integrity": {
+    "checksum": "b2c345440ece61a181475e063743bda2ea58dd0eb865a398c19ff88d3a6138cb",
+    "checksum_algorithm": "sha256"
+  },
+  "intended_use": "Training and evaluating skin-type classification models in research settings.",
+  "labels": {
+    "classes": [
+      {
+        "count": 620,
+        "name": "dry"
+      },
+      {
+        "count": 640,
+        "name": "normal"
+      },
+      {
+        "count": 600,
+        "name": "oily"
+      },
+      {
+        "count": 590,
+        "name": "combination"
+      }
+    ],
+    "field": "skin_type",
+    "labelling_protocol": "Two dermatologists labelled independently; disagreements resolved by a third reviewer (fictional protocol)."
+  },
+  "licence": {
+    "commercial_use": true,
+    "exact_text_available": true,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "limitations": "Fictional example. A real dataset would document demographic coverage, device bias, and known failure modes here.",
+  "name": "Example Skin Imaging Dataset",
+  "privacy": {
+    "anonymised": true,
+    "contains_direct_identifiers": false,
+    "method": "Faces cropped out, metadata stripped, subject IDs replaced with random codes."
+  },
+  "source": {
+    "official_url": "https://example.org/datasets/skin-imaging",
+    "organization": "Example University Dermatology Lab (fictional)",
+    "retrieved_at": "2026-01-15"
+  },
+  "splits": {
+    "test_subject_ids": [
+      "S201",
+      "S202",
+      "S203",
+      "S204"
+    ],
+    "train_subject_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008"
+    ],
+    "validation_subject_ids": [
+      "S101",
+      "S102",
+      "S103",
+      "S104"
+    ]
+  },
+  "subjects": {
+    "count": 1225,
+    "id_field": "subject_id",
+    "records": 2450
+  },
+  "version": "1.0.0"
+}
